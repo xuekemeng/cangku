@@ -1,0 +1,51 @@
+{
+  "code": 200,
+  "message": "请求成功",
+  "data": [
+    {
+      "id": 1,
+      "doctorName": "王医生",
+      "hospital": "中山大学肿瘤防治中心 胃肠外科 副主任医师",
+      "title": "克服面试紧张的技巧",
+      "tags": ["克服面试紧张的技巧", "第一：客观看待紧张情绪"],
+      "summary": "很多考生一想到自己面试时可能会紧张，心里便会产生抗拒感，其实紧张是正常的生理反应，学会接纳它才能更好地应对。",
+      "images": [
+        "https://via.placeholder.com/120x80?text=面试技巧1",
+        "https://via.placeholder.com/120x80?text=面试技巧2",
+        "https://via.placeholder.com/120x80?text=面试技巧3"
+      ],
+      "isFollowed": false,
+      "doctorId": 1001
+    },
+    {
+      "id": 2,
+      "doctorName": "李医生",
+      "hospital": "北京协和医院 心理科 主任医师",
+      "title": "如何缓解职场焦虑",
+      "tags": ["职场焦虑", "心理调节"],
+      "summary": "职场焦虑多源于对未知的恐惧和自我期待过高，通过拆解目标、正念冥想等方式可有效缓解，必要时可寻求专业心理帮助。",
+      "images": [
+        "https://via.placeholder.com/120x80?text=职场焦虑1",
+        "https://via.placeholder.com/120x80?text=职场焦虑2",
+        "https://via.placeholder.com/120x80?text=职场焦虑3"
+      ],
+      "isFollowed": true,
+      "doctorId": 1002
+    },
+    {
+      "id": 3,
+      "doctorName": "张医生",
+      "hospital": "上海瑞金医院 内分泌科 主治医师",
+      "title": "减脂期饮食搭配指南",
+      "tags": ["减脂饮食", "健康搭配"],
+      "summary": "减脂期并非单纯节食，需保证蛋白质摄入，控制精制碳水，多吃膳食纤维丰富的蔬菜，同时配合适量运动才能达到理想效果。",
+      "images": [
+        "https://via.placeholder.com/120x80?text=减脂饮食1",
+        "https://via.placeholder.com/120x80?text=减脂饮食2",
+        "https://via.placeholder.com/120x80?text=减脂饮食3"
+      ],
+      "isFollowed": false,
+      "doctorId": 1003
+    }
+  ]
+}
