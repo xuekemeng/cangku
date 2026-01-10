@@ -1,17 +1,20 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import Home from './pages/Home.jsx'
-import Search from './pages/Search.jsx'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Header from './components/Header';
+import FilterBar from './components/FilterBar';
+import CarList from './components/CarList';
+import CarDetail from './components/CarDetail';
 
-// 纯JSX路由组件
-const App = () => (
-  <BrowserRouter>
-    <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '10px' }}>
+const App = () => {
+  return (
+    <Router>
+      <Header />
+      <FilterBar />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/search" element={<Search />} />
+        <Route path="/" element={<CarList />} />
+        <Route path="/detail/:id" element={<CarDetail />} />
       </Routes>
-    </div>
-  </BrowserRouter>
-)
+    </Router>
+  );
+};
 
-export default App
+export default App;
